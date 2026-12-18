@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://mern-user-request-backend.onrender.com/api/:path*"
+      "destination": "https://mern-fsd-classroom.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",
