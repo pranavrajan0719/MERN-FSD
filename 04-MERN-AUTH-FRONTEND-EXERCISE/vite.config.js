@@ -2,7 +2,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-const BACKEND = 'https://mern-user-request-backend.onrender.com'
+const BACKEND = 'https://mern-fsd-classroom.onrender.com'
 
 export default defineConfig({
   plugins: [react()],
